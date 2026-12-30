@@ -32,7 +32,7 @@ dependencies = [
     "httplib2",
     "pydata_google_auth",
     "requests",
-    "urllib3>=2.8.1",
+    "urllib3",
     "typing-extensions>=4.15.0",
 ]
 
