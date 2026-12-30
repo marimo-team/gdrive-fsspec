@@ -1,3 +1,6 @@
+# Avoid dependency upper bounds so CI picks up new releases and catches regressions.
+# Before adding or raising a lower bound, check which existing environments it would exclude.
+
 [build-system]
 requires = ["setuptools>=77.0.3", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
