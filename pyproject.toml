@@ -23,6 +23,8 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
 ]
+# Do not set dependency upper bounds so CI picks up new releases and catches regressions.
+# We heavily scrutinize lower bounds to ensure backward compatibility.
 dependencies = [
     "fsspec",
     "google-api-python-client",
@@ -32,7 +34,7 @@ dependencies = [
     "httplib2",
     "pydata_google_auth",
     "requests",
-    "urllib3",
+    "urllib3>=2.8.1",
     "typing-extensions>=4.15.0",
 ]
 
