@@ -30,7 +30,7 @@ dependencies = [
     "google-auth-httplib2",
     "google-auth-oauthlib",
     "httplib2",
-    "pydata_google_auth>=1.10.0",
+    "pydata_google_auth",
     "requests",
     "urllib3>=2.8.1",
     "typing-extensions>=4.15.0",
