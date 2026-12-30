@@ -1,6 +1,3 @@
-# Avoid dependency upper bounds so CI picks up new releases and catches regressions.
-# Before adding or raising a lower bound, check which existing environments it would exclude.
-
 [build-system]
 requires = ["setuptools>=77.0.3", "setuptools_scm>=8"]
 build-backend = "setuptools.build_meta"
@@ -26,6 +23,8 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: 3.15",
 ]
+# Avoid dependency upper bounds so CI picks up new releases and catches regressions.
+# Before adding or raising a lower bound, check which existing environments it would exclude.
 dependencies = [
     "fsspec",
     "google-api-python-client",
@@ -35,7 +34,7 @@ dependencies = [
     "httplib2",
     "pydata_google_auth",
     "requests",
-    "urllib3",
+    "urllib3>=2.8.1",
     "typing-extensions>=4.15.0",
 ]
 
